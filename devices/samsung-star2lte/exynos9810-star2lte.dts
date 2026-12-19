@@ -1,0 +1,21 @@
+// SPDX-License-Identifier: GPL-2.0 OR BSD-3-Clause
+/*
+ * Samsung Galaxy S9+ (SM-G965F, star2lte) - erster Entwurf.
+ * Baut auf dem Linux-Gerätebaum des Galaxy S9 (starlte) auf.
+ */
+
+#include "exynos9810-starlte.dts"
+
+/ {
+	model = "Samsung Galaxy S9+ (SM-G965F)";
+	compatible = "samsung,star2lte", "samsung,exynos9810";
+
+	memory@80000000 {
+		device_type = "memory";
+		reg = <0x0 0x80000000 0x3c800000>,
+		      <0x0 0xc0000000 0x20000000>,
+		      <0x0 0xe1900000 0x1e700000>,
+		      <0x8 0x80000000 0x80000000>,
+		      <0x9 0x00000000 0x80000000>;
+	};
+};
